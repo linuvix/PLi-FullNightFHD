@@ -50,10 +50,12 @@
     <widget name="text" position="30,528" size="720,481" backgroundColor="secondBG" transparent="1" zPosition="1" font="Regular;30"/>
   </screen>
   <screen name="SelectionTemplate">
-    <ePixmap pixmap="backgrounds/info-panel.svg" position="10,510" size="760,530" zPosition="0"/>
     <panel name="BasicTemplate"/>
+    <ePixmap pixmap="backgrounds/info-panel.svg" position="10,510" size="760,530" zPosition="0"/>
+    <eLabel position="26,510" size="728,2" backgroundColor="#48C9BC" zPosition="1"/>
+    <eLabel position="26,552" size="728,1" backgroundColor="#38566B" zPosition="1"/>
     <widget source="session.VideoPicture" render="Pig" position="30,120" size="720,405" backgroundColor="transparent" zPosition="1"/>
-    <widget source="session.CurrentService" render="Label" position="30,125" size="720,30" zPosition="1" foregroundColor="white" transparent="1" font="Regular;28" borderColor="black" borderWidth="2" noWrap="1" valign="center" halign="center">
+    <widget source="session.CurrentService" render="Label" position="30,125" size="720,30" zPosition="2" foregroundColor="#F2F5F8" transparent="1" font="Regular;28" borderColor="#080E18" borderWidth="2" noWrap="1" valign="center" halign="center">
       <convert type="ServiceName">Name</convert>
     </widget>
   </screen>
@@ -231,8 +233,11 @@
     <widget name="list" conditional="list" position="780,100" size="1110,900" itemHeight="38" font="Regular;28" scrollbarMode="showOnDemand"/>
   </screen>
   <screen name="DescriptionTemplate">
-    <widget name="description" objectTypes="description,Button,Label" position="30,570" size="720,300" font="Regular;32" valign="top" halign="block"/>
-    <widget source="description" render="Label" objectTypes="description,StaticText" position="30,570" size="720,300" font="Regular;32" valign="top" halign="block"/>
+    <ePixmap pixmap="backgrounds/info-panel.svg" position="10,510" size="760,530" zPosition="0"/>
+    <eLabel position="26,510" size="728,2" backgroundColor="#48C9BC" zPosition="1"/>
+    <eLabel position="26,552" size="728,1" backgroundColor="#38566B" zPosition="1"/>
+    <widget name="description" objectTypes="description,Button,Label" position="30,570" size="720,420" zPosition="2" foregroundColor="#F2F5F8" font="Regular;30" valign="top" halign="block"/>
+    <widget source="description" render="Label" objectTypes="description,StaticText" position="30,570" size="720,420" zPosition="2" foregroundColor="#F2F5F8" font="Regular;30" valign="top" halign="block"/>
   </screen>
   <!-- Setup Panel PIG template -->
   <screen name="SetupPanelPIG">
