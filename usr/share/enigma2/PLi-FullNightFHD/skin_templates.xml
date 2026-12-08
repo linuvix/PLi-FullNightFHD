@@ -38,7 +38,7 @@
       <convert type="ClockToText">Date</convert>
     </widget>
   </screen>
-  <screen name="BasicTemplate">
+  <screen name="BasicTemplate">\n    <ePixmap pixmap="backgrounds/midnight-grid.svg" position="0,0" size="1920,1080" zPosition="-20"/>
     <panel name="TopTemplate"/>
     <panel name="ButtonTemplate"/>
     <eLabel position="0,1022" size="1920,58" backgroundColor="basictemplatecolor"/>
@@ -48,7 +48,7 @@
   <screen name="TextTemplate">
     <widget name="text" position="30,528" size="720,481" backgroundColor="secondBG" transparent="1" zPosition="1" font="Regular;30"/>
   </screen>
-  <screen name="SelectionTemplate">
+  <screen name="SelectionTemplate">\n    <ePixmap pixmap="backgrounds/info-panel.svg" position="10,510" size="760,530" zPosition="0"/>
     <panel name="BasicTemplate"/>
     <widget source="session.VideoPicture" render="Pig" position="30,120" size="720,405" backgroundColor="transparent" zPosition="1"/>
     <widget source="session.CurrentService" render="Label" position="30,125" size="720,30" zPosition="1" foregroundColor="white" transparent="1" font="Regular;28" borderColor="black" borderWidth="2" noWrap="1" valign="center" halign="center">
@@ -363,11 +363,11 @@
   <!-- ChannelSelection Template -->
   <screen name="ChannelSelectionTemplate" title="Channel Selection" position="fill" flags="wfNoBorder">
     <panel name="SelectionTemplate"/>
-    <widget name="list" position="780,108" size="1110,900" itemHeight="45" transparent="1" serviceNumberFont="Regular;34" scrollbarMode="showOnDemand" scrollbarWidth="6" serviceInfoFont="Regular;32" serviceNameFont="Regular;34" serviceItemHeight="45" picServiceEventProgressbar="window/sprogress.png" progressbarHeight="6" progressBarWidth="100" progressPercentWidth="60" colorEventProgressbarBorder="un33333a" fieldMargins="15" nonplayableMargins="15" colorEventProgressbarBorderSelected="darkgrey" colorServiceDescription="#a4c400" foregroundColorEventSelected="yellowsoft" progressbarBorderWidth="0" foregroundColorServiceNotAvail="#656565" backgroundColorMarked="#656565" colorServiceDescriptionFallback="yellowsoft" colorServiceDescriptionSelectedFallback="#a4c400" colorFallbackItem="#aaaaaa" colorServiceSelectedFallback="yellowsoft"/>
+    <widget name="list" position="780,108" size="1110,900" itemHeight="45" transparent="1" serviceNumberFont="Regular;34" scrollbarMode="showOnDemand" scrollbarWidth="6" serviceInfoFont="Regular;32" serviceNameFont="Regular;34" serviceItemHeight="45" picServiceEventProgressbar="window/sprogress.png" progressbarHeight="6" progressBarWidth="100" progressPercentWidth="60" colorEventProgressbarBorder="un33333a" fieldMargins="15" nonplayableMargins="15" colorEventProgressbarBorderSelected="darkgrey" colorServiceDescription="#48C9BC" foregroundColorEventSelected="#F2B84B" progressbarBorderWidth="0" foregroundColorServiceNotAvail="#656565" backgroundColorMarked="#656565" colorServiceDescriptionFallback="#48C9BC" colorServiceDescriptionSelectedFallback="#48C9BC" colorFallbackItem="#aaaaaa" colorServiceSelectedFallback="#F2B84B"/>
     <widget source="ServiceEvent" render="Label" position="30,527" size="720,30" foregroundColor="transponderinfo" font="Regular; 28" valign="center" halign="center" transparent="1" zPosition="1">
       <convert type="TransponderInfo"/>
     </widget>
-    <widget source="ServiceEvent" render="Label" position="30,557" size="720,30" foregroundColor="orange" font="Regular; 28" valign="center" halign="center" transparent="1" zPosition="1" backgroundColor="black">
+    <widget source="ServiceEvent" render="Label" position="30,557" size="720,30" foregroundColor="#F2B84B" font="Regular; 28" valign="center" halign="center" transparent="1" zPosition="1" backgroundColor="black">
       <convert type="ServiceName">Name</convert>
     </widget>
     <widget source="ServiceEvent" render="Label" position="30,585" size="90,32" transparent="1" foregroundColor="foreground" font="Regular;28" halign="left">
@@ -381,13 +381,13 @@
       <convert type="EventTime">EndTime</convert>
       <convert type="ClockToText">Format:%H:%M</convert>
     </widget>
-    <widget source="ServiceEvent" render="Label" position="30,618" size="720,35" transparent="1" foregroundColor="#0000ffff" noWrap="1" font="Regular; 30" halign="left">
+    <widget source="ServiceEvent" render="Label" position="30,618" size="720,35" transparent="1" foregroundColor="#F2B84B" noWrap="1" font="Regular; 30" halign="left">
       <convert type="EventName">Name</convert>
     </widget>
     <widget source="ServiceEvent" render="Label" position="30,655" size="720,213" transparent="1" font="Regular;30" halign="block">
       <convert type="EventName">FullDescription</convert>
     </widget>
-    <widget source="ServiceEvent" render="NextEpgInfo" position="30,872" size="720,140" transparent="1" timeColor="foreground" foregroundColor="#a4c400" noLabel="1" noWrap="1" font="Regular;30" NumberOfItems="4"/>
+    <widget source="ServiceEvent" render="NextEpgInfo" position="30,872" size="720,140" transparent="1" timeColor="foreground" foregroundColor="#48C9BC" noLabel="1" noWrap="1" font="Regular;30" NumberOfItems="4"/>
   </screen>
   <!-- Remote control templates -->
   <screen name="RcPanel">
