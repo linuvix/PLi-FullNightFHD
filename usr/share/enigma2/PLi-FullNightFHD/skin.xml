@@ -394,26 +394,27 @@
   <screen name="EventView" title="Eventview" position="fill" flags="wfNoBorder">
     <panel name="SelectionTemplate"/>
     <panel name="KeyMenuTemplate"/>
-    <widget name="epg_eventname" position="780,100" size="1110,70" transparent="1" font="Regular;30" halign="left" foregroundColor="foreground"/>
-    <widget name="FullDescription" position="780,176" size="1110,836" transparent="1" font="Regular;30" halign="block"/>
+    <eLabel position="780,166" size="1110,2" backgroundColor="#48C9BC" zPosition="1"/>
+    <widget name="epg_eventname" position="780,100" size="1110,58" transparent="1" font="Regular;32" halign="left" foregroundColor="#F2B84B"/>
+    <widget name="FullDescription" position="780,188" size="1110,824" transparent="1" font="Regular;30" halign="block" foregroundColor="#F2F5F8"/>
     <widget source="Service" render="Label" position="30,525" size="720,30" foregroundColor="transponderinfo" font="Regular;26" valign="center" halign="center" transparent="1" zPosition="1">
       <convert type="TransponderInfo"/>
     </widget>
-    <widget name="channel" position="30,592" size="720,45" transparent="1" font="Regular;33" halign="left"/>
-    <widget name="datetime" position="30,652" size="190,45" transparent="1" font="Regular;33" halign="left"/>
+    <widget name="channel" position="30,592" size="720,45" transparent="1" font="Regular;33" halign="left" foregroundColor="#F2F5F8"/>
+    <widget name="datetime" position="30,652" size="190,45" transparent="1" font="Regular;33" halign="left" foregroundColor="#AAB8C8"/>
     <widget source="Event" render="Label" position="210,652" size="120,45" transparent="1" font="Regular;33" halign="left">
       <convert type="EventTime">EndTime</convert>
       <convert type="ClockToText">Format: - %H:%M</convert>
     </widget>
-    <widget name="duration" position="30,712" size="720,45" transparent="1" font="Regular;33" halign="left"/>
+    <widget name="duration" position="30,712" size="720,45" transparent="1" font="Regular;33" halign="left" foregroundColor="#F2F5F8"/>
     <widget source="session.Event_Now" render="Label" position="135,712" size="285,45" transparent="1" zPosition="1" foregroundColor="foreground" font="Regular;32" halign="right">
       <convert type="EventTime">Remaining</convert>
       <convert type="RemainingToText">InMinutes</convert>
     </widget>
-    <widget source="Event" render="Label" position="30,772" size="720,35" transparent="1" zPosition="1" foregroundColor="blue" font="Regular;32" halign="left">
+    <widget source="Event" render="Label" position="30,772" size="720,35" transparent="1" zPosition="1" foregroundColor="#48C9BC" font="Regular;32" halign="left">
       <convert type="EventName">Genre</convert>
     </widget>
-    <widget source="Event" render="Label" position="30,832" size="720,35" transparent="1" zPosition="1" foregroundColor="blue" font="Regular;32" halign="left">
+    <widget source="Event" render="Label" position="30,832" size="720,35" transparent="1" zPosition="1" foregroundColor="#48C9BC" font="Regular;32" halign="left">
       <convert type="EventName">Rating</convert>
     </widget>
     <!--widget source="Event" render="Label" position="30,902" size="60,45" font="Regular;24" backgroundColor="secondBG" zPosition="1" transparent="1" foregroundColor="foreground" halign="left">
