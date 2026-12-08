@@ -2314,4 +2314,70 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth) // 2, orgpos.y() + 
     <panel name="KeyHelpLTemplate"/>
     <widget name="description" position="780,100" size="1110,912" itemHeight="38" font="Regular;30" verticalAlignment="top"/>
   </screen>
+
+  <!-- Additional OpenPLi scarthgap core screens, laid out for 1920x1080. -->
+  <screen name="configOSD" position="center,center" size="900,650" title="OSD settings">
+    <eLabel position="0,0" size="900,650" backgroundColor="background" zPosition="-1"/>
+    <widget name="txt_alpha" position="35,55" size="260,45" font="Regular;30"/>
+    <widget name="sld_alpha" position="320,55" size="530,45"/>
+    <widget name="txt_brightness" position="35,145" size="260,45" font="Regular;30"/>
+    <widget name="sld_brightness" position="320,145" size="530,45"/>
+    <widget name="txt_gamma" position="35,235" size="260,45" font="Regular;30"/>
+    <widget name="sld_gamma" position="320,235" size="530,45"/>
+    <widget name="okbutton" position="35,535" size="400,60"/>
+  </screen>
+  <screen name="EventViewContextMenu" position="center,center" size="900,600" title="Event view menu">
+    <eLabel position="0,0" size="900,600" backgroundColor="background" zPosition="-1"/>
+    <widget name="menu" position="25,25" size="850,550" scrollbarMode="showOnDemand" font="Regular;30"/>
+  </screen>
+  <screen name="HarddiskWait" position="center,center" size="1000,110" title="Please wait">
+    <eLabel position="0,0" size="1000,110" backgroundColor="background" zPosition="-1"/>
+    <widget name="wait" position="35,25" size="930,60" font="Regular;32" halign="center" valign="center"/>
+  </screen>
+  <screen name="NetworkSetup" position="center,center" size="1000,700" title="Network setup">
+    <eLabel position="0,0" size="1000,700" backgroundColor="background" zPosition="-1"/>
+    <widget name="menu" position="25,25" size="950,650" scrollbarMode="showOnDemand"/>
+  </screen>
+  <screen name="PictureInPicture" position="1380,55" zPosition="-1" size="480,270" flags="wfNoBorder" backgroundColor="transparent">
+    <widget name="video" position="0,0" size="480,270" backgroundColor="transparent"/>
+  </screen>
+  <screen name="RassInteractive" position="45,210" size="160,680" backgroundColor="transpWhite" flags="wfNoBorder">
+    <ePixmap pixmap="skin_default/icons/rass_logo.png" position="35,0" size="90,38" transparent="1" alphatest="on"/>
+    <eLabel text="Index" position="55,45" size="95,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <eLabel text="0" position="8,45" size="28,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <widget name="Marker" position="38,45" size="30,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <eLabel text="1" position="8,105" size="28,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <widget name="subpages_1" position="55,105" size="85,35" alphatest="on"/>
+    <eLabel text="2" position="8,165" size="28,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <widget name="subpages_2" position="55,165" size="85,35" alphatest="on"/>
+    <eLabel text="3" position="8,225" size="28,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <widget name="subpages_3" position="55,225" size="85,35" alphatest="on"/>
+    <eLabel text="4" position="8,285" size="28,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <widget name="subpages_4" position="55,285" size="85,35" alphatest="on"/>
+    <eLabel text="5" position="8,345" size="28,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <widget name="subpages_5" position="55,345" size="85,35" alphatest="on"/>
+    <eLabel text="6" position="8,405" size="28,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <widget name="subpages_6" position="55,405" size="85,35" alphatest="on"/>
+    <eLabel text="7" position="8,465" size="28,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <widget name="subpages_7" position="55,465" size="85,35" alphatest="on"/>
+    <eLabel text="8" position="8,525" size="28,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <widget name="subpages_8" position="55,525" size="85,35" alphatest="on"/>
+    <eLabel text="9" position="8,585" size="28,40" font="Regular;28" foregroundColor="black" backgroundColor="transpWhite"/>
+    <widget name="subpages_9" position="55,585" size="85,35" alphatest="on"/>
+  </screen>
+  <screen name="Scart" position="fill" backgroundColor="transparent"/>
+  <screen name="Subtitles" position="center,center" size="900,650" title="Subtitle selection">
+    <eLabel position="0,0" size="900,650" backgroundColor="background" zPosition="-1"/>
+    <widget name="config" position="25,25" zPosition="1" size="850,600" scrollbarMode="showOnDemand"/>
+  </screen>
+  <screen name="TimerEdit" position="center,center" size="1100,600" title="Timer edit">
+    <eLabel position="0,0" size="1100,600" backgroundColor="background" zPosition="-1"/>
+    <widget name="description" position="30,30" size="1040,70" font="Regular;34"/>
+    <widget name="lbegin" position="700,220" size="200,45" font="Regular;32" foregroundColor="red"/>
+    <widget name="lend" position="700,330" size="200,45" font="Regular;32" foregroundColor="green"/>
+    <widget name="begin" position="910,220" size="160,50" font="Regular;32"/>
+    <widget name="end" position="910,330" size="160,50" font="Regular;32"/>
+    <widget name="apply" position="30,500" size="480,60"/>
+  </screen>
+
 </skin>
