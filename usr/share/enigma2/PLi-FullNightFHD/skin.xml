@@ -55,15 +55,15 @@
     <color name="#25062748" value="#25062748"/>
     <color name="#254f7497" value="#254f7497"/>
     <color name="#7f000000" value="#7f000000"/>
-    <color name="background" value="#280B1018"/>
+    <color name="background" value="#F20B1421"/>
     <color name="basictemplatecolor" value="#00000000"/>
     <color name="black" value="#00000000"/>
     <color name="bluetransparent" value="#08001e4b"/>
-    <color name="blue" value="#0000B8E6"/>
-    <color name="cyan2" value="#004CC9DC"/>
-    <color name="cyan3" value="#0075D8E6"/>
-    <color name="cyan" value="#0000C6D9"/>
-    <color name="darkgrey" value="#005B6878"/>
+    <color name="blue" value="#0048C9C0"/>
+    <color name="cyan2" value="#0048C9C0"/>
+    <color name="cyan3" value="#0067D9D0"/>
+    <color name="cyan" value="#0048C9C0"/>
+    <color name="darkgrey" value="#00566B7C"/>
     <color name="dark" value="#00242424"/>
     <color name="#dddddd" value="#00dddddd"/>
     <color name="#e5b243" value="#00e5b243"/>
@@ -73,36 +73,36 @@
     <color name="foreground" value="#00F2F5F8"/>
     <color name="greentransparent" value="#08004c00"/>
     <color name="green" value="#0056c856"/>
-    <color name="grey" value="#00AAB5C2"/>
-    <color name="infobarBG" value="#50070B12"/>
-    <color name="listbox" value="#000f56a4"/>
+    <color name="grey" value="#0098AEBB"/>
+    <color name="infobarBG" value="#D20B1421"/>
+    <color name="listbox" value="#2830475A"/>
     <color name="notavailable" value="#005e5e5e"/>
     <color name="noTransBG" value="#00101214"/>
-    <color name="orange" value="#00ffc000"/>
+    <color name="orange" value="#00F2B84B"/>
     <color name="rds_text_bg" value="#00003258"/>
     <color name="redtransparent" value="#084c0000"/>
     <color name="red" value="#00ff4a3c"/>
     <color name="rssviewtop" value="#00005050"/>
-    <color name="secondBG" value="#18131B27"/>
-    <color name="secondFG" value="#00f9c731"/>
-    <color name="selectedBG" value="#1830485A"/>
-    <color name="selectedFGEvent" value="#00f0f0f0"/>
-    <color name="selectedFG" value="#0000D7FF"/>
-    <color name="selectorcolor" value="#1830485A"/>
-    <color name="toptemplatecolor" value="#000D1118"/>
+    <color name="secondBG" value="#E0142232"/>
+    <color name="secondFG" value="#00F2B84B"/>
+    <color name="selectedBG" value="#B833596B"/>
+    <color name="selectedFGEvent" value="#00F2F5F8"/>
+    <color name="selectedFG" value="#0048C9C0"/>
+    <color name="selectorcolor" value="#B833596B"/>
+    <color name="toptemplatecolor" value="#F20B1421"/>
     <color name="transparent" value="#ff000000"/>
     <color name="transpBlack" value="#2d101214"/>
     <color name="transpDark" value="#54242424"/>
-    <color name="transponderinfo" value="#00f0f0f0"/>
+    <color name="transponderinfo" value="#00F2F5F8"/>
     <color name="transpWhite" value="#70f0f0f0"/>
     <color name="un33333a" value="#0033333a"/>
     <color name="un40a0aa0" value="#040a0aa0"/>
     <color name="un4a00a0a" value="#04a00a0a"/>
     <color name="uncccccc" value="#00cccccc"/>
-    <color name="white" value="#00f0f0f0"/>
-    <color name="yellowsoft" value="#00E6B85C"/>
+    <color name="white" value="#00F2F5F8"/>
+    <color name="yellowsoft" value="#00F2B84B"/>
     <color name="yellowtransparent" value="#084b4b00"/>
-    <color name="yellow" value="#00FFC857"/>
+    <color name="yellow" value="#00F2B84B"/>
   </colors>
   <parameters>
     <parameter name="AutomaticVolumeAdjustmentEntryList0" value="20,2,980,35"/>
