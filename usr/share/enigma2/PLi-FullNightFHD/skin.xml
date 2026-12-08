@@ -2050,7 +2050,7 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth) // 2, orgpos.y() + 
     <ePixmap pixmap="buttons/key_info.png" alphatest="blend" position="82,1031" size="52,38"/>
     <ePixmap pixmap="buttons/key_help.png" alphatest="blend" position="135,1031" size="52,38"/>
     <widget name="prompt" position="868,180" size="954,35" font="Regular;30" noWrap="1" transparent="1"/>
-    <ePixmap pixmap="buttons/vkey_text.png" position="856,228" size="974,70" alphatest="blend" zPosition="-4"/>
+    <ePixmap pixmap="buttons/vkey_text.svg" position="856,228" size="974,70" alphatest="blend" zPosition="-4"/>
     <widget name="text" position="868,240" size="954,47" font="Regular;40" halign="right" noWrap="1" transparent="1"/>
     <widget name="list" position="868,305" size="952,340" backgroundColor="#1c2c5c" foregroundColor="window-fg" selectionDisabled="1" transparent="1"/>
     <widget name="locale" position="868,660" size="800,25" font="Regular;20" transparent="1"/>
@@ -2142,7 +2142,7 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth) // 2, orgpos.y() + 
   <screen name="InputBox" position="fill" title="Input" flags="wfNoBorder">
     <panel name="PigTemplate"/>
     <widget name="text" position="780,105" size="1110,39" font="Regular;33"/>
-    <ePixmap pixmap="buttons/vkey_text.png" position="927,210" size="816,78" zPosition="-4" alphatest="on"/>
+    <ePixmap pixmap="buttons/vkey_text.svg" position="927,210" size="816,78" zPosition="-4" alphatest="on"/>
     <widget name="input" position="932,227" size="806,45" font="Regular;38" valign="center"/>
   </screen>
   <!-- Location Box -->
