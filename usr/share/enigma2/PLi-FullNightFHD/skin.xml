@@ -1094,13 +1094,13 @@
     <panel name="PigTemplate"/>
     <widget name="filelist" position="780,100" size="1110,912" scrollbarMode="showOnDemand" scrollbarWidth="6"/>
   </screen>
-  <screen name="ServiceInfoSimple" position="fill" flags="wfNoBorder">
+<screen name="ServiceInfoSimple" position="fill" flags="wfNoBorder">
     <panel name="PigTemplate"/>
-    <widget name="infolist" position="780,100" size="1110,874" itemHeight="38" font="Regular;28" selectionDisabled="1" scrollbarMode="showOnDemand" scrollbarWidth="6"/>
-    <widget source="session.CurrentService" render="Label" position="780,405" size="1110,595" transparent="1" zPosition="2" foregroundColor="#0000ffff" font="Regular;30" halign="left" valign="top" noWrap="0">
+    <widget name="infolist" position="780,100" size="1110,420" itemHeight="38" font="Regular;28" selectionDisabled="1" scrollbarMode="showOnDemand" scrollbarWidth="6"/>
+    <widget source="session.CurrentService" render="Label" position="780,530" size="1110,430" transparent="1" zPosition="2" foregroundColor="#0000ffff" font="Regular;30" halign="left" valign="top" noWrap="0">
       <convert type="ServiceName">StreamUrl</convert>
     </widget>
-  </screen>
+</screen>
   <screen name="ServiceInfo" position="fill" flags="wfNoBorder">
     <panel name="ServiceInfoSimple"/>
     <widget source="session.CurrentService" render="Label" position="300,975" size="1590,37" transparent="1" zPosition="1" foregroundColor="foreground" font="Regular;33" valign="top" halign="center">
